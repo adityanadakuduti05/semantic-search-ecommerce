@@ -1,0 +1,4 @@
+opensearch-py==2.4.0
+requests==2.31.0
+tqdm==4.66.1
+pyyaml==6.0.1

@@ -1,0 +1,35 @@
+# Dataset
+dataset_path: "../amazon-products.csv"
+
+# Embedding service
+embedding_service_url: "http://localhost:8000"
+
+# OpenSearch
+opensearch_host: "localhost"
+opensearch_port: 9200
+index_name: "products"
+
+# Fields to embed (combined into one string for the model)
+embed_fields:
+  - title
+  - brand
+  - description
+  - categories
+
+# Fields to store in the database
+store_fields:
+  - asin
+  - title
+  - brand
+  - description
+  - categories
+  - final_price
+  - currency
+  - rating
+  - reviews_count
+  - availability
+  - image_url
+  - url
+
+# Batch size for embedding
+batch_size: 32
