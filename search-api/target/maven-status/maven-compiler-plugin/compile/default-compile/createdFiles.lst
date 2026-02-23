@@ -1,0 +1,8 @@
+com/semanticsearch/config/OpenSearchConfig.class
+com/semanticsearch/model/SearchRequest.class
+com/semanticsearch/model/SearchResponse.class
+com/semanticsearch/SemanticSearchApplication.class
+com/semanticsearch/model/ProductResult.class
+com/semanticsearch/service/SearchService.class
+com/semanticsearch/controller/SearchController.class
+com/semanticsearch/service/EmbeddingClient.class

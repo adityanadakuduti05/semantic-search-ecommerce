@@ -1,0 +1,8 @@
+/Users/sri/semantic-search/semantic-search-ecommerce/search-api/src/main/java/com/semanticsearch/SemanticSearchApplication.java
+/Users/sri/semantic-search/semantic-search-ecommerce/search-api/src/main/java/com/semanticsearch/config/OpenSearchConfig.java
+/Users/sri/semantic-search/semantic-search-ecommerce/search-api/src/main/java/com/semanticsearch/model/SearchRequest.java
+/Users/sri/semantic-search/semantic-search-ecommerce/search-api/src/main/java/com/semanticsearch/service/SearchService.java
+/Users/sri/semantic-search/semantic-search-ecommerce/search-api/src/main/java/com/semanticsearch/controller/SearchController.java
+/Users/sri/semantic-search/semantic-search-ecommerce/search-api/src/main/java/com/semanticsearch/service/EmbeddingClient.java
+/Users/sri/semantic-search/semantic-search-ecommerce/search-api/src/main/java/com/semanticsearch/model/ProductResult.java
+/Users/sri/semantic-search/semantic-search-ecommerce/search-api/src/main/java/com/semanticsearch/model/SearchResponse.java
